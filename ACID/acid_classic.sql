@@ -247,23 +247,28 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Master Kang (7325) - NSR
 -- Carlo Aurelius (8309) - NSR
 -- Myrokos Silentform (13085) - NSR
--- Thanthaldis Snowgleam (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
-('1321701','13217','0','0','100','1025','5000','7000','8000','11000','0','0','11','19642','1','0','0','0','0','0','0','0','0','0','Thanthaldis Snowgleam - Cast Cleave'),
-('1321702','13217','0','0','100','1025','3000','5000','5000','7000','0','0','11','19644','1','0','0','0','0','0','0','0','0','0','Thanthaldis Snowgleam - Cast Strike'),
--- Jekyll Flandring (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
-('1321901','13219','0','0','80','1025','1000','1000','7000','7000','0','0','11','11567','1','0','0','0','0','0','0','0','0','0','Jekyll Flandring - Cast Heroic Strike'),
+-- Thanthaldis Snowgleam 13217 (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
+('1321701','13217','11','0','100','0','0','0','0','0','0','0','11','12787','0','34','0','0','0','0','0','0','0','0','Thanthaldis Snowgleam - Cast Thrash on Spawn'),
+('1321702','13217','0','0','100','1025','5000','10000','8000','11000','0','0','11','19642','1','0','0','0','0','0','0','0','0','0','Thanthaldis Snowgleam - Cast Cleave'),
+('1321703','13217','0','0','100','1025','3000','5000','5000','7000','0','0','11','19644','1','0','0','0','0','0','0','0','0','0','Thanthaldis Snowgleam - Cast Strike'),
+-- Jekyll Flandring 13219 (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
+('1321901','13219','11','0','100','0','0','0','0','0','0','0','11','12787','0','34','0','0','0','0','0','0','0','0','Jekyll Flandring - Cast Thrash on Spawn'),
+('1321902','13219','0','0','80','1025','1000','1000','7000','7000','0','0','11','11567','1','0','0','0','0','0','0','0','0','0','Jekyll Flandring - Cast Heroic Strike'),
+('1321903','13219','0','0','100','1025','5000','10000','8000','11000','0','0','11','19642','1','0','0','0','0','0','0','0','0','0','Jekyll Flandring - Cast Cleave'),
 -- The Abominable Greench (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
 ('1360201','13602','11','0','100','0','0','0','0','0','0','0','1','8888','0','0','0','0','0','0','0','0','0','0','The Abominable Greench - Yell on Spawn'),
 -- Strange Snowman (13636) - NSR
 -- Corporal Teeka Bloodsnarl (13776) - NSR
--- Sergeant Durgen Stormpike (13777) - NSR
+-- Sergeant Durgen Stormpike 13777
+('1377701','13777','11','0','100','0','0','0','0','0','0','0','11','5301','0','34','0','0','0','0','0','0','0','0','Sergeant Durgen Stormpike - Cast Defensive State (DND) on Spawn'),
 -- Prospector Stonehewer (13816) - NSR
 -- Voggah Deathgrip (13817) - NSR
 -- Warmaster Laggrond (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
 ('1384001','13840','0','0','100','1025','5000','7000','8000','11000','0','0','11','19642','1','0','0','0','0','0','0','0','0','0','Warmaster Laggrond - Cast Cleave'),
 -- Lieutenant Haggerdin (UNOFFICIAL DATA) - NEED OFFICIAL DATA FOR THIS NPC
-('1384101','13841','0','0','100','1025','5000','7000','8000','11000','0','0','11','19130','1','0','0','0','0','0','0','0','0','0','Lieutenant Haggerdin - Cast Revenge'),
-('1384102','13841','0','0','100','1025','1000','4000','9000','14000','0','0','11','12169','0','0','0','0','0','0','0','0','0','0','Lieutenant Haggerdin - Cast Shield Block'),
+('1384101','13841','11','0','100','0','0','0','0','0','0','0','11','5301','0','34','0','0','0','0','0','0','0','0','Lieutenant Haggerdin - Cast Defensive State (DND) on Spawn'),
+('1384102','13841','0','0','100','1025','5000','7000','8000','11000','0','0','11','19130','1','0','0','0','0','0','0','0','0','0','Lieutenant Haggerdin - Cast Revenge'),
+('1384103','13841','0','0','100','1025','1000','4000','9000','14000','0','0','11','12169','0','0','0','0','0','0','0','0','0','0','Lieutenant Haggerdin - Cast Shield Block'),
 -- Gravis Slipknot (3.1.1 Official Data)
 ('1422101','14221','2','0','100','0','15','0','0','0','0','0','25','0','0','0','1','1150','0','0','0','0','0','0','Gravis Slipknot - Flee at 15% HP'),
 -- Araga (14222) - NSR
@@ -11466,14 +11471,23 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Jonathan the Revelator 15693
 -- Squire Leoren Mal'derath 15722
 -- Orgrimmar Elite Cavalryman 15854
+('1585401','15854','0','0','100','1025','0','20000','6000','30000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Orgrimmar Elite Cavalryman - Cast Mortal Strike'),
+('1585402','15854','0','0','100','1025','1000','20000','6000','30000','0','0','11','15754','1','0','0','0','0','0','0','0','0','0','Orgrimmar Elite Cavalryman - Cast Cleave'),
 -- Tauren Rifleman 15855
 -- Tauren Primalist 15856
 -- Stormwind Cavalryman 15857
+('1585701','15857','0','0','100','1025','0','20000','6000','30000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Stormwind Cavalryman - Cast Mortal Strike'),
+('1585702','15857','0','0','100','1025','1000','20000','6000','30000','0','0','11','15754','1','0','0','0','0','0','0','0','0','0','Stormwind Cavalryman - Cast Cleave'),
 -- Stormwind Infantryman 15858
 -- Stormwind Archmage 15859
 -- Kaldorei Marksman 15860
 -- Ironforge Cavalryman 15862
+('1586201','15862','0','0','100','1025','0','20000','6000','30000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Ironforge Cavalryman - Cast Mortal Strike'),
+('1586202','15862','0','0','100','1025','1000','20000','6000','30000','0','0','11','15754','1','0','0','0','0','0','0','0','0','0','Ironforge Cavalryman - Cast Cleave'),
 -- High Commander Lynore Windstryke 15866
+('1586601','15866','0','0','100','1025','0','15000','20000','40000','0','0','11','35205','15','0','0','0','0','0','0','0','0','0','High Commander Lynore Windstryke - Cast Vanish'),
+('1586602','15866','0','0','100','1025','1000','10000','60000','70000','0','0','11','6434','15','0','0','0','0','0','0','0','0','0','High Commander Lynore Windstryke - Cast Slice and Dice'),
+('1586603','15866','0','0','100','1025','1000','10000','4000','12000','0','0','11','15692','1','0','0','0','0','0','0','0','0','0','High Commander Lynore Windstryke - Cast Eviscerate'),
 -- Highlord Leoric Von Zeldig 15868
 ('1586801','15868','11','0','100','0','0','0','0','0','0','0','11','8990','0','34','11','18943','0','34','0','0','0','0','Highlord Leoric Von Zeldig - Cast Retribution Aura, Double Attack on Spawn'),
 ('1586802','15868','0','0','100','1025','20000','80000','20000','60000','0','0','11','15062','0','2','0','0','0','0','0','0','0','0','Highlord Leoric Von Zeldig - Cast Shield Wall'),
@@ -18971,10 +18985,10 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('1343902','13439','0','0','100','1025','9000','13000','18000','34000','0','0','11','16509','1','0','0','0','0','0','0','0','0','0','Wing Commander Vipore - Cast Rend'),
 -- Frostwolf Wolf Rider 13440
 ('1344001','13440','0','0','100','1025','0','15000','5000','15000','0','0','11','15663','1','0','0','0','0','0','0','0','0','0','Frostwolf Wolf Rider - Cast Cleave'),
-('1344002','13440','0','0','100','1025','0','20000','9000','14000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Frostwolf Wolf Rider - Cast Mortal Strike'),
+('1344002','13440','0','0','100','1025','0','20000','9000','18000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Frostwolf Wolf Rider - Cast Mortal Strike'),
 -- Frostwolf Wolf Rider Commander 13441
 ('1344101','13441','0','0','100','1025','0','15000','5000','15000','0','0','11','15663','1','0','0','0','0','0','0','0','0','0','Frostwolf Wolf Rider Commander - Cast Cleave'),
-('1344102','13441','0','0','100','1025','0','20000','9000','14000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Frostwolf Wolf Rider Commander - Cast Mortal Strike'),
+('1344102','13441','0','0','100','1025','0','20000','9000','18000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Frostwolf Wolf Rider Commander - Cast Mortal Strike'),
 -- Arch Druid Renferal 13442
 ('1344201','13442','1','0','100','1','1000','1000','600000','600000','0','0','11','22128','0','32','0','0','0','0','0','0','0','0','Arch Druid Renferal - Cast Thorns OOC'),
 ('1344202','13442','0','0','100','1025','2000','5000','5000','8000','0','0','11','22206','4','544','0','0','0','0','0','0','0','0','Arch Druid Renferal - Cast Moonfire'),
@@ -19101,10 +19115,12 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('1355701','13557','0','0','100','1025','1000','3000','3000','5000','0','0','11','15498','1','0','0','0','0','0','0','0','0','0','Champion Irondeep Surveyor - Cast Holy Smite'),
 ('1355702','13557','0','0','100','1025','4000','7000','20000','24000','0','0','11','15654','1','0','0','0','0','0','0','0','0','0','Champion Irondeep Surveyor - Cast Shadow Word: Pain'),
 ('1355703','13557','2','0','100','1025','50','0','15000','20000','0','0','11','15586','0','0','0','0','0','0','0','0','0','0','Champion Irondeep Surveyor - Cast Heal at 50% HP'),
--- Stormpike Ram Rider (13576) - NSR
+-- Stormpike Ram Rider 13576
+('1357601','13576','0','0','100','1025','0','15000','5000','15000','0','0','11','15663','1','0','0','0','0','0','0','0','0','0','Stormpike Ram Rider - Cast Cleave'),
+('1357602','13576','0','0','100','1025','0','20000','9000','18000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Stormpike Ram Rider - Cast Mortal Strike'),
 -- Stormpike Ram Rider Commander 13577 - s.15663 classic only
-('1357701','13577','0','0','100','1025','5000','8000','9000','13000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Stormpike Ram Rider Commander - Cast Mortal Strike'),
-('1357702','13577','0','0','100','1025','4000','7000','7000','9000','0','0','11','15663','1','0','0','0','0','0','0','0','0','0','Stormpike Ram Rider Commander - Cast Cleave'),
+('1357701','13577','0','0','100','1025','0','15000','5000','15000','0','0','11','15663','1','0','0','0','0','0','0','0','0','0','Stormpike Ram Rider Commander - Cast Cleave'),
+('1357702','13577','0','0','100','1025','0','20000','9000','18000','0','0','11','16856','1','0','0','0','0','0','0','0','0','0','Stormpike Ram Rider Commander - Cast Mortal Strike'),
 -- Frostwolf Stable Master (13616) - NSR
 -- Stormpike Stable Master (13617) - NSR
 -- Stabled Frostwolf (13618) - NSR
