@@ -2471,8 +2471,9 @@ function backup_restore()
   local choice=100;
   while true; do
     echo
-    read -n 1 -e -p "Please choose a file to restore : " choice
-    if [[ $choice -lt $count ]]; then
+    read -n 1 -e -p "Please choose a file to restore : " choice || exit 1
+    # only a digit: an empty answer (Enter typed after the menu choice) would count as file 0
+    if [[ "$choice" = [0-9] ]] && [[ $choice -lt $count ]]; then
       break
     else
       if [[ $choice -eq 9 ]];then
